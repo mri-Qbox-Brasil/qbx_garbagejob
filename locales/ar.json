@@ -1,15 +1,28 @@
 {
     "error": {
-        "cancled": "فشل",
+        "cancel": "تم الإلغاء",
         "no_truck": "ليس لديك شاحنة",
         "not_enough": "(%s مطلوب) بيس لديك اموال كافية",
         "too_far": "أنت بعيد جدًا عن نقطة الإنزال",
         "early_finish": "(%s أكملت: | %s المجموع:)",
-        "never_clocked_on": "You never clocked on!"
+        "never_clocked_on": "لم تبدأ العمل أصلًا!",
+        "all_occupied": "جميع المواقف مشغولة"
     },
     "success": {
         "clear_routes": "%s تم مسح مسار الطريق لـ",
         "pay_slip": "($%s المجموع | %s القسيمة:) تم الدفع لحسابك المصرفي"
+    },
+    "target": {
+        "talk": "تحدث مع عامل النظافة",
+        "grab_garbage": "أخذ كيس القمامة",
+        "dispose_garbage": "التخلص من كيس القمامة"
+    },
+    "menu": {
+        "header": "قائمة عمل النظافة",
+        "collect": "استلام الراتب",
+        "return_collect": "أعد الشاحنة واستلم راتبك من هنا!",
+        "route": "طلب مسار",
+        "request_route": "طلب مسار لجمع القمامة"
     },
     "info": {
         "payslip_collect": "~g~E~w~ - ﻞﻴﺼﺤﺗ",
@@ -24,9 +37,9 @@
         "depot_issue": "حدثت مشكلة في المستودع. يرجى الرجوع",
         "done_working": "لقد انتهيت من العمل! ارجع إلى المستودع",
         "started": "لقد بدأت العمل. تم تحديد المكان في الخريطة",
-        "grab_garbage": "~g~E~w~ - ﻊﻤﺟ",
+        "grab_garbage": "[E] - ﻊﻤﺟ",
         "stand_grab_garbage": "ﺔﻣﺎﻤﻗ ﺲﻴﻛ ﻰﻠﻋ ﺀﻼﻴﺘﺳﻼﻟ ﺎﻨﻫ ﻒﻗ",
-        "dispose_garbage": "~g~E~w~ - ﺔﻣﺎﻤﻘﻟﺍ ﺲﻴﻛ ﻦﻣ ﺺﻠﺨﺗ",
+        "dispose_garbage": "[E] - ﺔﻣﺎﻤﻘﻟﺍ ﺲﻴﻛ ﻦﻣ ﺺﻠﺨﺗ",
         "progressbar": "جاري التخلص منها",
         "garbage_in_truck": "ﻚﺘﻨﺣﺎﺷ ﻲﻓ ﺔﺒﻴﻘﺤﻟﺍ ﻊﺿ",
         "stand_here": "ﺎﻨﻫ ﻒﻗ",
@@ -34,7 +47,9 @@
         "payout_deposit": "(+ $%s الوديعة)",
         "store_truck":  "~g~E~w~ - ﺔﻣﺎﻤﻘﻟﺍ ﺔﻨﺣﺎﺷ ﻦﻳﺰﺨﺗ",
         "get_truck":  "~g~E~w~ - ﺔﻣﺎﻤﻘﻟﺍ ﺔﻨﺣﺎﺷ",
-        "stops_left": "You have %s stops left!"
+        "picking_bag": "جاري أخذ كيس القمامة..",
+        "talk": "[E] تحدث مع عامل النظافة",
+        "stops_left": "عدد المحطات المتبقية لك: %s!"
     },
     "warning": {}
 }

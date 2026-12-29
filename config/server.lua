@@ -1,4 +1,5 @@
 return {
+    requireJob = false, -- true: only players with the garbage job can work
     vehicle = 'trash2',
     giveItemReward = true,
     itemRewardChance = 75,
